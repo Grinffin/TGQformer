@@ -1,0 +1,30 @@
+batch_size: 1
+test_batch_size: 1
+num_workers: 4
+
+first_stage_epochs: 0
+second_stage_epochs: 3
+
+lr_qformer: 3.0e-5
+lr_llm: 3.0e-5
+10700_image_dir: './images_train_2'
+
+10700_train_data_path: './i2i_dataset_train_filtered_2.csv'
+
+num_samples: 10
+eval_datasets: ['10700']
+
+10700_sku_pair_txt_path: './test_pairs_top1_60k.csv'
+10700_sku_embed_txt_path: './test_gallery_60k.csv'
+
+use_lora: True
+lora_r: 8
+lora_alpha: 16
+lora_dropout: 0
+num_query_tokens: 3
+
+llm_path: './qwen3-embedding'
+clip_path: './clip'
+
+output_dir: './outputs/test10w_hard-2'
+result_dir: './outputs/test10w_hard-2'

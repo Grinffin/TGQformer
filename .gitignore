@@ -1,0 +1,10 @@
+clip/
+outputs/
+qwen3-embedding/
+
+# Local Python caches and notebooks artifacts
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.ipynb_checkpoints/
